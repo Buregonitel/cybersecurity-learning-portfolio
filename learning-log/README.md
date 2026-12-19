@@ -23,19 +23,39 @@
 | Неделя  | Период              | Основные темы | Статус          | Ссылка |
 |---------|---------------------|---------------|-----------------|--------|
 | Week 01 | 29 сен – 05 окт     | —             | 🟡 In progress  | [Открыть](./2026-10-week-01.md) |
+| Week 02 | 06–12 октября       | —             | —               | [Открыть](./2026-10-week-02.md) |
+| Week 03 | 13–19 октября       | —             | —               | [Открыть](./2026-10-week-03.md) |
+| Week 04 | 20–26 октября       | —             | —               | [Открыть](./2026-10-week-04.md) |
+
+### 2026 — Ноябрь
+
+| Неделя  | Период              | Основные темы | Статус         | Ссылка |
+|---------|---------------------|---------------|----------------|--------|
+| Week 01 | 27 окт – 02 ноя     | —             | —              | [Открыть](./2026-11-week-01.md) |
+| Week 02 | 03–09 ноября        | —             | —              | [Открыть](./2026-11-week-02.md) |
+| Week 03 | 10–16 ноября        | THM Nmap / Logs, tcpdump, Malware Traffic Analysis, PortSwigger SQLi | ✅ Completed | [Открыть](./2026-11-week-03.md) |
+| Week 04 | 17–23 ноября        | PortSwigger (XSS, CSRF, SSRF, Access Control) | ✅ Completed | [Открыть](./2026-11-week-04.md) |
+
+### 2026 — Декабрь
+
+| Неделя  | Период              | Основные темы | Статус         | Ссылка |
+|---------|---------------------|---------------|----------------|--------|
+| Week 01 | 01–07 декабря       | PortSwigger Access Control + remaining categories | ✅ Completed | [Открыть](./2026-12-week-01.md) |
+| Week 02 | 08–14 декабря       | OWASP Juice Shop (SQLi, XSS, Access Control start) | ✅ Completed | [Открыть](./2026-12-week-02.md) |
+| Week 03 | 15–21 декабря       | Juice Shop (Auth, CSRF partial), portfolio documentation | ✅ Completed | [Открыть](./2026-12-week-03.md) |
 
 ---
 
-## 📊 Общая статистика (на конец сентября)
+## 📊 Общая статистика (на середину декабря 2026)
 
-| Платформа                    | Прогресс                          |
-|-----------------------------|-----------------------------------|
-| LabEx                       | ~69 Linux VM labs                 |
-| Linux Journey               | 9 разделов                        |
-| Cisco Networking Academy    | Networking Basics + Intro to Cybersecurity |
-| TryHackMe                   | 2 rooms (Linux + Windows Fundamentals) |
-| freeCodeCamp Python         | 102/102 (Python Basics)           |
-| Professor Messer Network+   | Начал просмотр                    |
+| Платформа                    | Прогресс                                      |
+|-----------------------------|-----------------------------------------------|
+| PortSwigger Web Security Academy | ~30 Apprentice labs                       |
+| OWASP Juice Shop            | 16 challenges (1 partial – CSRF)              |
+| TryHackMe                   | Nmap series + Logs rooms + earlier fundamentals |
+| Wireshark / tcpdump         | Practice labs + 3 malware traffic exercises   |
+| Cisco Networking Academy    | Networking Basics + Intro to Cybersecurity    |
+| LabEx / Linux Journey       | Completed earlier phase                       |
 
 ---
 
