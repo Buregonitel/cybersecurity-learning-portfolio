@@ -1,51 +1,50 @@
-#  Networking Basics — Cisco Networking Academy
+# Networking Basics — Cisco Networking Academy
 
-Сертификат о прохождении курса **Networking Basics** от **Cisco Networking Academy**.
+Certificate of completion for **Networking Basics** from **Cisco Networking Academy**.
 
 ## Course
 
-**Networking Basics**
+**Networking Basics**  
+Platform: Cisco Networking Academy
 
-Платформа: Cisco Networking Academy
+## Main Topics
 
-## Основные темы
+The course covered the fundamentals of computer networking:
 
-В рамках курса изучались основы компьютерных сетей:
+- Network devices
+- Network media
+- Network protocols
+- IP addressing
+- Ethernet
+- LAN basics
+- Basic network device configuration
+- Wireless networks
+- Network services
+- Basic network connectivity troubleshooting
 
-- сетевые устройства;
-- сетевые среды передачи данных;
-- сетевые протоколы;
-- IP-адресация;
-- Ethernet;
-- основы работы LAN;
-- базовая настройка сетевых устройств;
-- беспроводные сети;
-- сетевые сервисы;
-- базовая диагностика сетевого соединения.
+## Practice
 
-##  Практика
+The course included practical labs and exercises related to configuring and verifying network connections.
 
-Курс включал практические лабораторные работы и задания, связанные с настройкой и проверкой сетевых подключений.
+Hands-on work was performed in **Cisco Packet Tracer**, including device configuration and connectivity testing.
 
-В рамках обучения выполнялись практические работы в **Cisco Packet Tracer**, включая настройку сетевых устройств и проверку соединения.
+Related labs: [cisco-packet-tracer-labs](https://github.com/Buregonitel/cisco-packet-tracer-labs)
 
-[cisco-packet-tracer-labs](https://github.com/Buregonitel/cisco-packet-tracer-labs)
+## Certificate
 
-##  Certificate
-
-Сертификат подтверждает успешное прохождение курса **Networking Basics**.
+This certificate confirms the successful completion of **Networking Basics**.
 
 ![Cisco Networking Basics Certificate](Networking-Basics-Certificate.png)
 
-📄 [Open Certificate PDF](https://github.com/Buregonitel/cybersecurity-learning-portfolio/blob/main/certifications/Cisco-Certificate/Networking/Networking-Basics-Certificate.pdf)
+📄 [Open Certificate PDF](Networking-Basics-Certificate.pdf)
 
-##  Verification
+## Verification
 
-Профиль Cisco Networking Academy:
+Cisco Networking Academy profile:
 
 [My Cisco Networking Academy Profile](https://www.netacad.com/profile?tab=badges)
 
-##  Skills
+## Skills
 
 - Networking Fundamentals
 - IPv4
@@ -57,6 +56,6 @@
 - Basic Network Troubleshooting
 - Cisco Packet Tracer
 
-##  Status
+## Status
 
 **Completed ✅**
