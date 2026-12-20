@@ -1,4 +1,4 @@
-# Networking Basics — Cisco Networking Academy
+# Networking Basics - Cisco Networking Academy
 
 Certificate of completion for **Networking Basics** from **Cisco Networking Academy**.
 
@@ -58,4 +58,4 @@ Cisco Networking Academy profile:
 
 ## Status
 
-**Completed ✅**
+**Completed**
