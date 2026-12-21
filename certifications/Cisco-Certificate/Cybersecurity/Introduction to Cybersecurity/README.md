@@ -1,4 +1,4 @@
-# Introduction to Cybersecurity — Cisco Networking Academy
+# Introduction to Cybersecurity - Cisco Networking Academy
 
 Certificate of completion for **Introduction to Cybersecurity** from **Cisco Networking Academy**.
 
@@ -57,4 +57,4 @@ Cisco Networking Academy profile:
 
 ## Status
 
-**Completed ✅**
+**Completed**
