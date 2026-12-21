@@ -1,38 +1,37 @@
 # Introduction to Cybersecurity — Cisco Networking Academy
 
-Сертификат о прохождении курса **Introduction to Cybersecurity** от **Cisco Networking Academy**.
+Certificate of completion for **Introduction to Cybersecurity** from **Cisco Networking Academy**.
 
 ## Course
 
-**Introduction to Cybersecurity**
+**Introduction to Cybersecurity**  
+Platform: Cisco Networking Academy
 
-Платформа: Cisco Networking Academy
+## Main Topics
 
-## Основные темы
+The course covered the fundamentals of cybersecurity:
 
-В рамках курса изучались основы кибербезопасности:
+- What cybersecurity is and why it matters
+- Types of cyber attacks and threat actors
+- Malware and common attack techniques
+- Methods of infiltration
+- Vulnerabilities and exploits
+- Personal data protection and privacy
+- Safe online behaviour
+- Protecting devices and networks
+- Organizational security approaches
+- Legal and ethical aspects of cybersecurity
+- Career paths in cybersecurity
 
-- что такое кибербезопасность и почему она важна;
-- типы кибератак и злоумышленников;
-- вредоносное ПО (malware);
-- методы проникновения (infiltration);
-- уязвимости и эксплойты;
-- защита персональных данных и приватности;
-- безопасное поведение в сети;
-- защита устройств и сетей;
-- подходы к защите организаций;
-- правовые и этические аспекты кибербезопасности;
-- карьерные пути в сфере cybersecurity.
+## Practice
 
-## Практика
+The course included interactive modules, quizzes, and practical exercises focused on understanding common threats and basic protection methods.
 
-Курс включал интерактивные задания, квизы и практические упражнения, направленные на понимание угроз и базовых методов защиты.
-
-Особое внимание уделялось анализу типичных атак и способам защиты личных данных и устройств.
+Special attention was given to analysing typical attacks and ways to protect personal data and devices.
 
 ## Certificate
 
-Сертификат подтверждает успешное прохождение курса **Introduction to Cybersecurity**.
+This certificate confirms the successful completion of **Introduction to Cybersecurity**.
 
 ![Cisco Introduction to Cybersecurity Certificate](Introduction-to-Cybersecurity-Certificate.png)
 
@@ -40,7 +39,7 @@
 
 ## Verification
 
-Профиль Cisco Networking Academy:
+Cisco Networking Academy profile:
 
 [My Cisco Networking Academy Profile](https://www.netacad.com/profile?tab=badges)
 
