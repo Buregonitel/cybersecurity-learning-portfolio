@@ -57,4 +57,4 @@ Cisco Networking Academy profile:
 
 ## Status
 
-**Completed ✅**
+**Completed**
