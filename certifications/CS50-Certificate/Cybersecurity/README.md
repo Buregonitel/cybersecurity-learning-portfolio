@@ -59,4 +59,4 @@ Official certificate page:
 
 ## Status
 
-**Completed ✅**
+**Completed**
